@@ -14,5 +14,5 @@ test('market-brief · example and contract',async()=>{
  assert.equal(await execute(sample),out)
 })
 test('market-brief · missing or inconsistent data',async()=>{
- for(const bad of [null,{},[],{"from":"2026-01-05","to":"2026-01-05","indices":[{"name":"Demo","previous":100,"current":102,"source":"Seria A"}]}])await assert.rejects(execute(bad))
+ for(const bad of [null,{},[],{"from":"2026-01-05","to":"2026-01-05","indices":[{"name":"Demo","previous":100,"current":102,"source":"Series A"}]}])await assert.rejects(execute(bad))
 })

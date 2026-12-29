@@ -1,29 +1,16 @@
 ---
 name: market-brief
 version: 0.1.0
-description: Porównanie zamknięć w odstępie siedmiu dni
+description: Compare closing prices seven days apart
 ---
-# market-brief
 
-## Wejście
+# Compare closing prices seven days apart
 
-Datowane odczyty indeksów i źródła.
+Provide dated closing prices for each series from a consistent source and currency. The pilot reports a percentage change when both prices are present and the baseline is positive. It does not infer a cause.
 
-## Zadanie
+## Local pilot
 
-Porównaj zamknięcia tygodniowe bez przypisywania przyczyn.
-
-## Wynik
-
-Zmiany procentowe i informacja o brakach.
-
-## Ograniczenia
-
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
-
-## Pilot lokalny 0.1.0
-
-Porównanie zamknięć w odstępie siedmiu dni. Wejściem jest obiekt JSON według przykładu. Wynikiem jest tekst do przeglądu. Brak połączeń z siecią, zapisu i dostępu do urządzeń. Podawaj wyłącznie zanonimizowane dane. Daty w formacie RRRR-MM-DD.
+Pass an anonymized JSON object and review the returned text. This pilot has no network, storage or device access. Use ISO dates in YYYY-MM-DD format.
 
 ```json
 {
@@ -34,12 +21,10 @@ Porównanie zamknięć w odstępie siedmiu dni. Wejściem jest obiekt JSON wedł
       "name": "Demo",
       "previous": 100,
       "current": 102,
-      "source": "Seria A"
+      "source": "Series A"
     }
   ]
 }
 ```
 
-Test z katalogu skilla — `node --test skill.test.mjs`.
-
-Z katalogu repozytorium uruchom przykład poleceniem `node pilot.mjs market-brief`. Własne dane przekaż jako ostatni argument, np. `node pilot.mjs market-brief dane.json`. Uruchamiaj wyłącznie sprawdzony kod z tej gałęzi.
+From the repository root, run `node pilot.mjs market-brief` with the example or append the path to a sanitized JSON file. Run `node --test skill.test.mjs` from the skill directory.

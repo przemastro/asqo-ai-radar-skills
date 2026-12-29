@@ -1,0 +1,27 @@
+{
+  "from": "2026-03-16",
+  "to": "2026-03-23",
+  "prices": [
+    {
+      "name": "Demo",
+      "source": "Series A",
+      "date": "2026-03-16",
+      "currency": "USD",
+      "close": 100
+    },
+    {
+      "name": "Demo",
+      "source": "Series A",
+      "date": "2026-03-23",
+      "currency": "USD",
+      "close": 102
+    },
+    {
+      "name": "Demo B",
+      "source": "Series A",
+      "date": "2026-03-16",
+      "currency": "USD",
+      "close": 100
+    }
+  ]
+}

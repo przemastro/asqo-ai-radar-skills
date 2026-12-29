@@ -1,6 +1,15 @@
 # ASQO · AI Radar
 
-- [ai-research-radar](skills/ai-research-radar/SKILL.md) · pilotaż 0.2.0. Tworzy lokalny szkic z opisanych źródeł. Testy uruchom poleceniem `node --test radar.test.mjs`.
-- [market-brief](skills/market-brief/SKILL.md) · projekt bez kodu wykonawczego.
+These pilots run locally on authorized input. The Hub verifies the exact revision and sample output before approval. A repository update alone grants no permission. Never commit personal reports or credentials.
 
-Aplikacja używa kopii z określonej rewizji. Aktualizacja repozytorium nie podmienia automatycznie działającego kodu. Nie zapisuj w repozytorium prywatnych raportów.
+## Skills
+
+- [ai-news-collector](skills/ai-news-collector/SKILL.md) · 0.1.0
+- [ai-research-radar](skills/ai-research-radar/SKILL.md) · 0.2.0
+- [horizon-impact](skills/horizon-impact/SKILL.md) · 0.1.0
+- [market-brief](skills/market-brief/SKILL.md) · 0.1.0
+- [market-monitor](skills/market-monitor/SKILL.md) · 0.1.0
+- [research-monitor](skills/research-monitor/SKILL.md) · 0.1.0
+- [signal-filter](skills/signal-filter/SKILL.md) · 0.1.0
+
+Run `node --test` for the synthetic test suite. For JSON pilots use `node pilot.mjs <skill-id>` to run a sample. The networking and input adapters live outside the isolated skill runtime.
