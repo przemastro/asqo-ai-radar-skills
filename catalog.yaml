@@ -1,0 +1,11 @@
+catalog_version: 1
+repository: przemastro/asqo-ai-radar-skills
+skills:
+  - id: ai-research-radar
+    version: 0.1.0
+    maturity: DRAFT
+    path: skills/ai-research-radar/SKILL.md
+  - id: market-brief
+    version: 0.1.0
+    maturity: DRAFT
+    path: skills/market-brief/SKILL.md
