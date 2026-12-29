@@ -1,17 +1,17 @@
 # market-brief
 
-## Wejście
+## Input
 
-Datowane odczyty indeksów i źródła.
+Dated index readings and their sources.
 
-## Zadanie
+## Task
 
-Porównaj zamknięcia tygodniowe bez przypisywania przyczyn.
+Compare weekly closing values without attributing changes to specific causes.
 
-## Wynik
+## Output
 
-Zmiany procentowe i informacja o brakach.
+Report percentage changes and flag any missing data.
 
-## Ograniczenia
+## Constraints
 
-Tylko przekazane dane. Bez działań zewnętrznych. Oznacz braki i nie uzupełniaj ich domysłami.
+Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.
