@@ -1,17 +1,30 @@
-# market-brief
+---
+name: market-brief
+version: 0.1.0
+description: Compare closing prices seven days apart
+---
 
-## Input
+# Compare closing prices seven days apart
 
-Dated index readings and their sources.
+Provide dated closing prices for each series from a consistent source and currency. The pilot reports a percentage change when both prices are present and the baseline is positive. It does not infer a cause.
 
-## Task
+## Local pilot
 
-Compare weekly closing values without attributing changes to specific causes.
+Pass an anonymized JSON object and review the returned text. This pilot has no network, storage or device access. Use ISO dates in YYYY-MM-DD format.
 
-## Output
+```json
+{
+  "from": "2026-01-05",
+  "to": "2026-01-12",
+  "indices": [
+    {
+      "name": "Demo",
+      "previous": 100,
+      "current": 102,
+      "source": "Series A"
+    }
+  ]
+}
+```
 
-Report percentage changes and flag any missing data.
-
-## Constraints
-
-Use only the supplied data. Take no external actions. Flag missing information and do not fill gaps with guesses.
+From the repository root, run `node pilot.mjs market-brief` with the example or append the path to a sanitized JSON file. Run `node --test skill.test.mjs` from the skill directory.

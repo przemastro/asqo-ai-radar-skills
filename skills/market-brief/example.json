@@ -1,0 +1,12 @@
+{
+  "from": "2026-01-05",
+  "to": "2026-01-12",
+  "indices": [
+    {
+      "name": "Demo",
+      "previous": 100,
+      "current": 102,
+      "source": "Series A"
+    }
+  ]
+}
